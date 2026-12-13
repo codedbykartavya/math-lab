@@ -41,7 +41,7 @@ P = np.array([[1.0, 2.0], [3.0, 4.0]])
 Q = np.array([[5.0, 6.0], [7.0, 8.0]])
 print(matmul(P, Q))
 print(Q @ P)
-print(P * Q)  # (C) predict this one
+print(P * Q)
 
 R = np.array([[0.0, -1.0], [1.0, 0.0]])  # rotate 90°
 S = np.array([[1.0, 1.0], [0.0, 1.0]])  # shear
