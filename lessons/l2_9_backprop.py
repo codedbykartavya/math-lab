@@ -49,6 +49,7 @@ def numerical(name: str, eps: float = 1e-6) -> np.ndarray:
 for name in ["W1", "b1", "w2", "b2"]:
     print(name, numerical(name))
 
+# with torch
 import torch
 
 W1t = torch.tensor([0.5, -1.0], requires_grad=True)
