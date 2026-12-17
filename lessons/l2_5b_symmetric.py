@@ -2,25 +2,25 @@ import numpy as np
 
 S = np.array([[5.0, 2.0], [2.0, 2.0]])
 
-# ---- eigh: the symmetric-matrix version of eig ----
+# eigh : the symmetric-matrix version of eig
 vals, Q = np.linalg.eigh(S)
 print("eigenvalues (ascending):", vals)
-print("Q (eigenvectors as columns):\n", Q)
+print("Q (eigenvectors as columns): \n", Q)
 print("Q is orthogonal:", np.allclose(Q.T @ Q, np.eye(2)))
 print("S = Q Λ Qᵀ:", np.allclose(Q @ np.diag(vals) @ Q.T, S))
 
-# ---- sum of weighted projections ----
+# sum of weighted projections
 q1 = np.array([2.0, 1.0]) / np.sqrt(5)
 q2 = np.array([1.0, -2.0]) / np.sqrt(5)
 print(6 * np.outer(q1, q1) + 1 * np.outer(q2, q2))
 
-# ---- the quadratic form ----
+# the quadratic form
 x = np.array([1.0, -1.0])
-print("xᵀSx:", x @ S @ x)
+print("xᵀSx", x @ S @ x)
 
-# ---- positive-definiteness tests ----
-print(np.linalg.eigvalsh(np.array([[1.0, 0.0], [0.0, -1.0]])))  # saddle: one negative
-print(np.linalg.cholesky(S))  # works: S is PD
+# positive definiteness tests
+print(np.linalg.eigvalsh(np.array([1.0, 0.0], [0.0, -1.0])))
+print(np.linalg.cholesky(5))
 
 # ---- the Module 1 mystery ----
 rng = np.random.default_rng(0)
