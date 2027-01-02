@@ -22,7 +22,6 @@ for divisor, label in [(5, "÷n"), (4, "÷(n-1)"), (6, "÷(n+1)")]:
         f"{label:7s} average {est.mean():.3f}   MSE {((est - true_var) ** 2).mean():.3f}"
     )
 
-# ---- bias–variance for polynomial fits ----
 f = lambda x: np.sin(np.pi * x)
 sigma, n = 0.3, 15
 x = np.linspace(-1, 1, n)
